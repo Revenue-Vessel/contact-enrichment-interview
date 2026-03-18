@@ -1,0 +1,25 @@
+[
+  { "id": "c01", "firstName": "Alice", "lastName": "Johnson", "domain": "google.com" },
+  { "id": "c02", "firstName": "Bob", "lastName": "Smith", "email": "bob@existing.com", "domain": "microsoft.com" },
+  { "id": "c03", "firstName": "Carol", "lastName": "Williams", "domain": "apple.com" },
+  { "id": "c04", "firstName": "David", "lastName": "Brown", "domain": "amazon.com" },
+  { "id": "c05", "firstName": "Eve", "lastName": "Davis", "domain": "meta.com" },
+  { "id": "c06", "firstName": "Frank", "lastName": "Miller", "domain": "stripe.com" },
+  { "id": "c07", "firstName": "Grace", "lastName": "Wilson", "domain": "salesforce.com" },
+  { "id": "c08", "firstName": "Hank", "lastName": "Moore", "domain": "github.com" },
+
+  { "id": "c09", "firstName": "Ivy", "lastName": "Taylor", "domain": "fakecorp.xyz" },
+  { "id": "c10", "firstName": "Jack", "lastName": "Anderson", "domain": "notreal.biz" },
+  { "id": "c11", "firstName": "Karen", "lastName": "Thomas", "domain": "doesnotexist.io" },
+  { "id": "c12", "firstName": "Leo", "lastName": "Jackson", "domain": "invalid.test" },
+
+  { "id": "c13", "firstName": "Alice", "lastName": "Johnson", "domain": "google.com" },
+  { "id": "c14", "firstName": "Bob", "lastName": "Smith", "email": "bob@existing.com", "domain": "microsoft.com" },
+  { "id": "c15", "firstName": "Carol", "lastName": "Williams", "domain": "apple.com" },
+  { "id": "c16", "firstName": "David", "lastName": "Brown", "domain": "amazon.com" },
+
+  { "id": "c17", "firstName": "Mia" },
+  { "id": "c18", "lastName": "Roberts", "domain": "google.com" },
+  { "id": "c19", "firstName": "Noah", "lastName": "Clark", "phone": "+15551234567" },
+  { "id": "c20", "domain": "stripe.com" }
+]
